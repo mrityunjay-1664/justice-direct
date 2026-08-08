@@ -1,0 +1,9 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+backend/config.json
+.env
+*.log
+.expo/
+dist/

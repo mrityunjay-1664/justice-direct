@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Justice Direct",
+    "slug": "justice-direct",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#1B3A5C",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "in.justicedirect.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B3A5C"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "in.justicedirect.app",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
